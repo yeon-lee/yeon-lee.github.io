@@ -50,7 +50,9 @@ jobs:
       - name: Setup Ruby 💎
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.3.5"
+          # "3.3" = latest 3.3.x: newer runner images (ubuntu-latest is Ubuntu 26.04
+          # since Nov 2026) only ship the latest patch release, so an exact pin breaks.
+          ruby-version: "3.3"
           bundler-cache: true
       - name: Setup Node 🧰
         uses: actions/setup-node@v4
