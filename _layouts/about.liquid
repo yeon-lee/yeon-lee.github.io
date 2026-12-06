@@ -12,6 +12,14 @@ layout: default
       {% else %}
         {{ site.title }}
       {% endif %}
+      {% comment %} Local addition: icon links after the title (front matter: title_links). {% endcomment %}
+      {% if page.title_links %}
+        <span class="title-links">
+          {% for link in page.title_links %}
+            <a href="{{ link.url }}" title="{{ link.label }}" aria-label="{{ link.label }}" target="_blank" rel="noopener noreferrer"><i class="{{ link.icon }}" aria-hidden="true"></i></a>
+          {% endfor %}
+        </span>
+      {% endif %}
     </h1>
     <p class="desc">{{ page.subtitle }}</p>
   </header>

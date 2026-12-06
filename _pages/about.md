@@ -4,6 +4,15 @@ title: Home
 permalink: /
 hero: group-photo.jpg # banner photo above the title (assets/img/); 2:1, about 2000x1000
 hero_alt: Members of the Lee group talking around a table in front of a chalkboard
+# Icon links shown right after the "Lee Group @ UIUC" title. `icon` takes Font Awesome
+# (fa-...) or Academicons (ai ...) classes; add or remove entries freely.
+title_links:
+  - label: Google Scholar
+    icon: ai ai-google-scholar-square
+    url: https://scholar.google.com/citations?user=fyVphr4AAAAJ
+  - label: University profile (Illinois Physics)
+    icon: fa-solid fa-building-columns
+    url: https://physics.illinois.edu/people/directory/profile/jongyeon
 
 # Group-first landing page: no profile block here (it lives on /bio/).
 selected_papers: true # includes a list of papers marked as "selected={true}"

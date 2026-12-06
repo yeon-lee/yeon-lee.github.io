@@ -315,6 +315,29 @@ h3 {
   }
 }
 
+/* icon links right after the home-page title (front matter `title_links:`;
+   _layouts/about.liquid): Google Scholar, university profile */
+.title-links {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  margin-left: 0.45em;
+  font-size: 0.62em;
+  vertical-align: 0.12em;
+  white-space: nowrap;
+
+  a {
+    color: var(--global-theme-color);
+    text-decoration: none;
+    transition: opacity 0.15s ease;
+
+    &:hover,
+    &:focus {
+      opacity: 0.7;
+      text-decoration: none;
+    }
+  }
+}
 
 /* ---- 5. navbar ------------------------------------------------------------ */
 
