@@ -177,6 +177,18 @@ drew-kim:
   - Jong Yeon Lee
   primary: quant-ph
 shashwat-chakraborty:
+- id: '2612.06422'
+  title: Spin-position locking in a reciprocal non-Hermitian system
+  venue: arXiv:2612.06422
+  date: '2026-12-03'
+  url: https://arxiv.org/abs/2612.06422
+  authors:
+  - Shashwat Chakraborty
+  - Samuel Panjwani
+  - Yoonseok Hwang
+  - Gaurav Bahl
+  - Taylor L. Hughes
+  primary: cond-mat.mes-hall
 - id: '2610.40651'
   title: Renormalization for Robust Memory without Synchronization
   venue: arXiv:2610.40651
